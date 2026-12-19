@@ -92,6 +92,7 @@ resource "aws_ecs_service" "api" {
 }
 
 resource "aws_sfn_state_machine" "case_workflow" {
+  # checkov:skip=CKV_AWS_285:Full state transition logging (level=ALL) is enabled with include_execution_data=false intentionally to keep PDPA customer PII out of CloudWatch Logs.
   name     = "${var.project_name}-${var.environment}-case-workflow"
   role_arn = aws_iam_role.sfn.arn
   type     = "STANDARD"
