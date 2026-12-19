@@ -95,6 +95,8 @@ jobs:
 
       - name: TFLint check
         working-directory: terraform/environments/${{ matrix.env }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           tflint --init --config "${{ github.workspace }}/terraform/.tflint.hcl"
           tflint --config "${{ github.workspace }}/terraform/.tflint.hcl"
