@@ -111,6 +111,23 @@ docker compose up --build
 .venv/bin/python -m fincrime.cli eval
 ```
 
+### Option B: Local Python (No Docker Required)
+
+```bash
+# Ensure dependencies are installed in .venv
+.venv/bin/pip install -e ".[dev]"
+
+# Terminal 1 — FastAPI backend
+.venv/bin/uvicorn fincrime.api.app:app --port 8000
+
+# Terminal 2 — Streamlit Analyst Console (http://localhost:8501)
+.venv/bin/streamlit run src/fincrime/ui/app.py
+
+# Terminal 3 — Seed synthetic SG/MY demo cases & run 90-case eval gate
+.venv/bin/python -m fincrime.cli seed-demo --api-url http://127.0.0.1:8000
+.venv/bin/python -m fincrime.cli eval
+```
+
 ---
 
 ## GCP Mapping
