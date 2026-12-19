@@ -1,0 +1,18 @@
+version: "1.0.0"
+
+aml_triage:
+  min_escalation_precision: 0.85
+  min_escalation_recall: 0.90
+  min_str_recall: 0.90
+  min_citation_correctness: 0.95
+
+kyc_onboarding:
+  min_extraction_accuracy: 0.95
+  min_screening_recall: 0.95
+  min_crr_accuracy: 0.90
+  min_edd_routing_recall: 0.95
+
+soc2_review:
+  min_finding_recall: 0.90
+  min_finding_precision: 0.85
+  min_citation_correctness: 0.95

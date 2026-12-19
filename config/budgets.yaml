@@ -1,0 +1,23 @@
+version: "1.0.0"
+
+agent_limits:
+  aml_triage:
+    max_tokens: 15000
+    max_cost_usd: 0.45
+  kyc_onboarding:
+    max_tokens: 12000
+    max_cost_usd: 0.40
+  soc2_review:
+    max_tokens: 24000
+    max_cost_usd: 0.75
+
+model_pricing_per_1k:
+  mock-bedrock-v1:
+    prompt: 0.001
+    completion: 0.002
+  anthropic.claude-3-5-sonnet-20241022-v2:0:
+    prompt: 0.003
+    completion: 0.015
+  default:
+    prompt: 0.003
+    completion: 0.015

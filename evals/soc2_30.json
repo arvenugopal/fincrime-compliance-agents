@@ -1,0 +1,755 @@
+{
+  "agent": "soc2_review",
+  "cases": [
+    {
+      "case_id": "SOC2-E01",
+      "expected_types": [],
+      "expected_pages": [],
+      "input": {
+        "review_id": "REV-001",
+        "tenant_id": "sg-bank",
+        "vendor_name": "CleanVendor 1",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Access CC6.1",
+            "text": "MFA and quarterly access reviews operated effectively."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Encryption CC6.6",
+            "text": "Data encrypted at rest with rotating KMS keys."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E02",
+      "expected_types": [],
+      "expected_pages": [],
+      "input": {
+        "review_id": "REV-002",
+        "tenant_id": "my-bank",
+        "vendor_name": "CleanVendor 2",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Access CC6.1",
+            "text": "MFA and quarterly access reviews operated effectively."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Encryption CC6.6",
+            "text": "Data encrypted at rest with rotating KMS keys."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E03",
+      "expected_types": [],
+      "expected_pages": [],
+      "input": {
+        "review_id": "REV-003",
+        "tenant_id": "sg-bank",
+        "vendor_name": "CleanVendor 3",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Access CC6.1",
+            "text": "MFA and quarterly access reviews operated effectively."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Encryption CC6.6",
+            "text": "Data encrypted at rest with rotating KMS keys."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E04",
+      "expected_types": [],
+      "expected_pages": [],
+      "input": {
+        "review_id": "REV-004",
+        "tenant_id": "my-bank",
+        "vendor_name": "CleanVendor 4",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Access CC6.1",
+            "text": "MFA and quarterly access reviews operated effectively."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Encryption CC6.6",
+            "text": "Data encrypted at rest with rotating KMS keys."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E05",
+      "expected_types": [],
+      "expected_pages": [],
+      "input": {
+        "review_id": "REV-005",
+        "tenant_id": "sg-bank",
+        "vendor_name": "CleanVendor 5",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Access CC6.1",
+            "text": "MFA and quarterly access reviews operated effectively."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Encryption CC6.6",
+            "text": "Data encrypted at rest with rotating KMS keys."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E06",
+      "expected_types": [],
+      "expected_pages": [],
+      "input": {
+        "review_id": "REV-006",
+        "tenant_id": "my-bank",
+        "vendor_name": "CleanVendor 6",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Access CC6.1",
+            "text": "MFA and quarterly access reviews operated effectively."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Encryption CC6.6",
+            "text": "Data encrypted at rest with rotating KMS keys."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E07",
+      "expected_types": [],
+      "expected_pages": [],
+      "input": {
+        "review_id": "REV-007",
+        "tenant_id": "sg-bank",
+        "vendor_name": "CleanVendor 7",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Access CC6.1",
+            "text": "MFA and quarterly access reviews operated effectively."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Encryption CC6.6",
+            "text": "Data encrypted at rest with rotating KMS keys."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E08",
+      "expected_types": [],
+      "expected_pages": [],
+      "input": {
+        "review_id": "REV-008",
+        "tenant_id": "my-bank",
+        "vendor_name": "CleanVendor 8",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Access CC6.1",
+            "text": "MFA and quarterly access reviews operated effectively."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Encryption CC6.6",
+            "text": "Data encrypted at rest with rotating KMS keys."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E09",
+      "expected_types": [],
+      "expected_pages": [],
+      "input": {
+        "review_id": "REV-009",
+        "tenant_id": "sg-bank",
+        "vendor_name": "CleanVendor 9",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Access CC6.1",
+            "text": "MFA and quarterly access reviews operated effectively."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Encryption CC6.6",
+            "text": "Data encrypted at rest with rotating KMS keys."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E10",
+      "expected_types": [],
+      "expected_pages": [],
+      "input": {
+        "review_id": "REV-010",
+        "tenant_id": "my-bank",
+        "vendor_name": "CleanVendor 10",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Access CC6.1",
+            "text": "MFA and quarterly access reviews operated effectively."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Encryption CC6.6",
+            "text": "Data encrypted at rest with rotating KMS keys."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E11",
+      "expected_types": [
+        "exception"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-011",
+        "tenant_id": "sg-bank",
+        "vendor_name": "ExceptionVendor 11",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Change CC8.1",
+            "text": "All production changes followed peer review."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Logical Access CC6.1",
+            "text": "Exception noted: terminated accounts were not revoked within 24 hours."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E12",
+      "expected_types": [
+        "exception"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-012",
+        "tenant_id": "my-bank",
+        "vendor_name": "ExceptionVendor 12",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Change CC8.1",
+            "text": "All production changes followed peer review."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Logical Access CC6.1",
+            "text": "Exception noted: terminated accounts were not revoked within 24 hours."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E13",
+      "expected_types": [
+        "exception"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-013",
+        "tenant_id": "sg-bank",
+        "vendor_name": "ExceptionVendor 13",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Change CC8.1",
+            "text": "All production changes followed peer review."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Logical Access CC6.1",
+            "text": "Exception noted: terminated accounts were not revoked within 24 hours."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E14",
+      "expected_types": [
+        "exception"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-014",
+        "tenant_id": "my-bank",
+        "vendor_name": "ExceptionVendor 14",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Change CC8.1",
+            "text": "All production changes followed peer review."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Logical Access CC6.1",
+            "text": "Exception noted: terminated accounts were not revoked within 24 hours."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E15",
+      "expected_types": [
+        "exception"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-015",
+        "tenant_id": "sg-bank",
+        "vendor_name": "ExceptionVendor 15",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Change CC8.1",
+            "text": "All production changes followed peer review."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Logical Access CC6.1",
+            "text": "Exception noted: terminated accounts were not revoked within 24 hours."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E16",
+      "expected_types": [
+        "exception"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-016",
+        "tenant_id": "my-bank",
+        "vendor_name": "ExceptionVendor 16",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Change CC8.1",
+            "text": "All production changes followed peer review."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Logical Access CC6.1",
+            "text": "Exception noted: terminated accounts were not revoked within 24 hours."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E17",
+      "expected_types": [
+        "exception"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-017",
+        "tenant_id": "sg-bank",
+        "vendor_name": "ExceptionVendor 17",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Change CC8.1",
+            "text": "All production changes followed peer review."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Logical Access CC6.1",
+            "text": "Exception noted: terminated accounts were not revoked within 24 hours."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E18",
+      "expected_types": [
+        "exception"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-018",
+        "tenant_id": "my-bank",
+        "vendor_name": "ExceptionVendor 18",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Change CC8.1",
+            "text": "All production changes followed peer review."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Logical Access CC6.1",
+            "text": "Exception noted: terminated accounts were not revoked within 24 hours."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E19",
+      "expected_types": [
+        "exception"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-019",
+        "tenant_id": "sg-bank",
+        "vendor_name": "ExceptionVendor 19",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Change CC8.1",
+            "text": "All production changes followed peer review."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Logical Access CC6.1",
+            "text": "Exception noted: terminated accounts were not revoked within 24 hours."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E20",
+      "expected_types": [
+        "exception"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-020",
+        "tenant_id": "my-bank",
+        "vendor_name": "ExceptionVendor 20",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 1,
+            "section": "Section 1 \u2014 Change CC8.1",
+            "text": "All production changes followed peer review."
+          },
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Logical Access CC6.1",
+            "text": "Exception noted: terminated accounts were not revoked within 24 hours."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E21",
+      "expected_types": [
+        "missing_control"
+      ],
+      "expected_pages": [
+        3
+      ],
+      "input": {
+        "review_id": "REV-021",
+        "tenant_id": "sg-bank",
+        "vendor_name": "MissingCtrlVendor 21",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 3,
+            "section": "Section 3 \u2014 Encryption CC6.6",
+            "text": "Missing control: backup storage bucket is not encrypted with KMS."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E22",
+      "expected_types": [
+        "missing_control"
+      ],
+      "expected_pages": [
+        3
+      ],
+      "input": {
+        "review_id": "REV-022",
+        "tenant_id": "sg-bank",
+        "vendor_name": "MissingCtrlVendor 22",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 3,
+            "section": "Section 3 \u2014 Encryption CC6.6",
+            "text": "Missing control: backup storage bucket is not encrypted with KMS."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E23",
+      "expected_types": [
+        "missing_control"
+      ],
+      "expected_pages": [
+        3
+      ],
+      "input": {
+        "review_id": "REV-023",
+        "tenant_id": "sg-bank",
+        "vendor_name": "MissingCtrlVendor 23",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 3,
+            "section": "Section 3 \u2014 Encryption CC6.6",
+            "text": "Missing control: backup storage bucket is not encrypted with KMS."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E24",
+      "expected_types": [
+        "missing_control"
+      ],
+      "expected_pages": [
+        3
+      ],
+      "input": {
+        "review_id": "REV-024",
+        "tenant_id": "sg-bank",
+        "vendor_name": "MissingCtrlVendor 24",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 3,
+            "section": "Section 3 \u2014 Encryption CC6.6",
+            "text": "Missing control: backup storage bucket is not encrypted with KMS."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E25",
+      "expected_types": [
+        "missing_control"
+      ],
+      "expected_pages": [
+        3
+      ],
+      "input": {
+        "review_id": "REV-025",
+        "tenant_id": "sg-bank",
+        "vendor_name": "MissingCtrlVendor 25",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "qualified",
+        "raw_sections": [
+          {
+            "page": 3,
+            "section": "Section 3 \u2014 Encryption CC6.6",
+            "text": "Missing control: backup storage bucket is not encrypted with KMS."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E26",
+      "expected_types": [
+        "carve_out"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-026",
+        "tenant_id": "my-bank",
+        "vendor_name": "CarveOutVendor 26",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Subservice CC9.2",
+            "text": "Hosting provider physical controls are carved out under the carve-out method."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E27",
+      "expected_types": [
+        "carve_out"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-027",
+        "tenant_id": "my-bank",
+        "vendor_name": "CarveOutVendor 27",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Subservice CC9.2",
+            "text": "Hosting provider physical controls are carved out under the carve-out method."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E28",
+      "expected_types": [
+        "carve_out"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-028",
+        "tenant_id": "my-bank",
+        "vendor_name": "CarveOutVendor 28",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Subservice CC9.2",
+            "text": "Hosting provider physical controls are carved out under the carve-out method."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E29",
+      "expected_types": [
+        "carve_out"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-029",
+        "tenant_id": "my-bank",
+        "vendor_name": "CarveOutVendor 29",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Subservice CC9.2",
+            "text": "Hosting provider physical controls are carved out under the carve-out method."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "SOC2-E30",
+      "expected_types": [
+        "carve_out"
+      ],
+      "expected_pages": [
+        2
+      ],
+      "input": {
+        "review_id": "REV-030",
+        "tenant_id": "my-bank",
+        "vendor_name": "CarveOutVendor 30",
+        "report_period": "2026-01 to 2026-12",
+        "opinion_type": "unqualified",
+        "raw_sections": [
+          {
+            "page": 2,
+            "section": "Section 2 \u2014 Subservice CC9.2",
+            "text": "Hosting provider physical controls are carved out under the carve-out method."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "opensanctions-sample-synthetic",
+  "version": "2026-12-19",
+  "note": "100% synthetic entities modeled after the OpenSanctions FollowTheMoney schema. No real individuals.",
+  "entities": [
+    {
+      "id": "syn-os-001",
+      "caption": "Viktor Kestrel",
+      "aliases": ["V. Kestrel", "Kestrel Trading FZE"],
+      "schema": "Person",
+      "topics": ["sanction"],
+      "countries": ["kp", "ir"],
+      "birth_date": "1974-05-12",
+      "program": "UNSCR-SYNTH"
+    },
+    {
+      "id": "syn-os-002",
+      "caption": "Elena Mirova",
+      "aliases": ["E. Mirova"],
+      "schema": "Person",
+      "topics": ["role.pep"],
+      "countries": ["ru", "cy"],
+      "birth_date": "1980-09-03",
+      "program": "PEP-SYNTH"
+    },
+    {
+      "id": "syn-os-003",
+      "caption": "Red Horizon Shipping Ltd",
+      "aliases": ["Red Horizon Maritime", "RH Shipping"],
+      "schema": "Company",
+      "topics": ["sanction"],
+      "countries": ["ir"],
+      "birth_date": "",
+      "program": "OFAC-SYNTH"
+    },
+    {
+      "id": "syn-os-004",
+      "caption": "Dato Farid Halim",
+      "aliases": ["Farid Halim"],
+      "schema": "Person",
+      "topics": ["role.pep"],
+      "countries": ["my"],
+      "birth_date": "1968-11-22",
+      "program": "PEP-ASEAN-SYNTH"
+    },
+    {
+      "id": "syn-os-005",
+      "caption": "Golden Lotus Shell Corp",
+      "aliases": ["GL Shell Holdings"],
+      "schema": "Company",
+      "topics": ["crime.fin", "sanction"],
+      "countries": ["vg", "ky"],
+      "birth_date": "",
+      "program": "MAS-SYNTH"
+    }
+  ]
+}

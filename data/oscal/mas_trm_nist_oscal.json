@@ -1,0 +1,145 @@
+{
+  "catalog": {
+    "uuid": "5e1d8c2a-9a30-4f7c-8e1f-000000000001",
+    "metadata": {
+      "title": "MAS TRM Guidelines & NIST SP 800-53 Rev. 5 Control Catalogue (Synthetic OSCAL Subset)",
+      "last-modified": "2026-12-19T00:00:00Z",
+      "version": "1.0.0",
+      "oscal-version": "1.1.2"
+    },
+    "groups": [
+      {
+        "id": "access-control",
+        "title": "Access Control (CC6.1 / CC6.2 / CC6.3)",
+        "controls": [
+          {
+            "id": "mas-trm-9.1",
+            "title": "Least Privilege & MFA Access Control",
+            "props": [
+              { "name": "nist-mapping", "value": "AC-2, AC-6, IA-2(1)" },
+              { "name": "tsc-mapping", "value": "CC6.1, CC6.2" },
+              { "name": "severity-if-failed", "value": "HIGH" }
+            ],
+            "parts": [
+              {
+                "id": "mas-trm-9.1_smt",
+                "name": "statement",
+                "prose": "Enforce MFA, least-privilege RBAC, quarterly access reviews, and termination revocation within 24 hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "change-management",
+        "title": "Change Management (CC8.1)",
+        "controls": [
+          {
+            "id": "mas-trm-11.2",
+            "title": "Segregated Production Change Approval",
+            "props": [
+              { "name": "nist-mapping", "value": "CM-3, CM-5" },
+              { "name": "tsc-mapping", "value": "CC8.1" },
+              { "name": "severity-if-failed", "value": "HIGH" }
+            ],
+            "parts": [
+              {
+                "id": "mas-trm-11.2_smt",
+                "name": "statement",
+                "prose": "All production changes require peer review, testing evidence, and documented CAB/change approval prior to deployment."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cryptography",
+        "title": "Encryption & Key Management (CC6.6 / CC6.7)",
+        "controls": [
+          {
+            "id": "mas-trm-12.1",
+            "title": "Encryption at Rest, in Transit & Key Rotation",
+            "props": [
+              { "name": "nist-mapping", "value": "SC-8, SC-12, SC-28" },
+              { "name": "tsc-mapping", "value": "CC6.6, CC6.7" },
+              { "name": "severity-if-failed", "value": "CRITICAL" }
+            ],
+            "parts": [
+              {
+                "id": "mas-trm-12.1_smt",
+                "name": "statement",
+                "prose": "Encrypt sensitive data at rest (AES-256) and in transit (TLS 1.2+) with rotating KMS/HSM keys."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "logging-monitoring",
+        "title": "Security Monitoring & Audit Logging (CC7.2 / CC7.3)",
+        "controls": [
+          {
+            "id": "mas-trm-14.1",
+            "title": "Tamper-Evident Audit Logging & SIEM Monitoring",
+            "props": [
+              { "name": "nist-mapping", "value": "AU-2, AU-6, AU-9" },
+              { "name": "tsc-mapping", "value": "CC7.2, CC7.3" },
+              { "name": "severity-if-failed", "value": "HIGH" }
+            ],
+            "parts": [
+              {
+                "id": "mas-trm-14.1_smt",
+                "name": "statement",
+                "prose": "Centralized, immutable security audit logs with alerting on anomalous events and at least 12 months retention."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "backup-resilience",
+        "title": "Backup, Recovery & Business Continuity (A1.2)",
+        "controls": [
+          {
+            "id": "mas-trm-15.1",
+            "title": "Backup Encryption & Annual DR Testing",
+            "props": [
+              { "name": "nist-mapping", "value": "CP-4, CP-9" },
+              { "name": "tsc-mapping", "value": "A1.2" },
+              { "name": "severity-if-failed", "value": "MEDIUM" }
+            ],
+            "parts": [
+              {
+                "id": "mas-trm-15.1_smt",
+                "name": "statement",
+                "prose": "Maintain encrypted backups and execute documented disaster recovery restoration tests at least annually."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vendor-subservice",
+        "title": "Third-Party Subservice Oversight (CC9.2)",
+        "controls": [
+          {
+            "id": "mas-trm-5.2",
+            "title": "Subservice Carve-Out & CUEC Tracking",
+            "props": [
+              { "name": "nist-mapping", "value": "SR-3, SA-9" },
+              { "name": "tsc-mapping", "value": "CC9.2" },
+              { "name": "severity-if-failed", "value": "MEDIUM" }
+            ],
+            "parts": [
+              {
+                "id": "mas-trm-5.2_smt",
+                "name": "statement",
+                "prose": "Document and review carved-out subservice organizations and Complementary User Entity Controls (CUECs)."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

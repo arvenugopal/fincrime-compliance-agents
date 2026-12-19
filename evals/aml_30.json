@@ -1,0 +1,794 @@
+{
+  "agent": "aml_triage",
+  "cases": [
+    {
+      "case_id": "AML-E01",
+      "expected_action": "close",
+      "expected_escalated": false,
+      "input": {
+        "alert_id": "ALT-001",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-001",
+        "customer_name": "Benign Trader 1",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 50000.0,
+        "trigger_reason": "routine_variance",
+        "transactions": [
+          {
+            "amount_sgd": 12000.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 8500.0,
+            "counterparty_country": "MY"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E02",
+      "expected_action": "close",
+      "expected_escalated": false,
+      "input": {
+        "alert_id": "ALT-002",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-002",
+        "customer_name": "Benign Trader 2",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 50000.0,
+        "trigger_reason": "routine_variance",
+        "transactions": [
+          {
+            "amount_sgd": 12000.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 8500.0,
+            "counterparty_country": "MY"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E03",
+      "expected_action": "close",
+      "expected_escalated": false,
+      "input": {
+        "alert_id": "ALT-003",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-003",
+        "customer_name": "Benign Trader 3",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 50000.0,
+        "trigger_reason": "routine_variance",
+        "transactions": [
+          {
+            "amount_sgd": 12000.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 8500.0,
+            "counterparty_country": "MY"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E04",
+      "expected_action": "close",
+      "expected_escalated": false,
+      "input": {
+        "alert_id": "ALT-004",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-004",
+        "customer_name": "Benign Trader 4",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 50000.0,
+        "trigger_reason": "routine_variance",
+        "transactions": [
+          {
+            "amount_sgd": 12000.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 8500.0,
+            "counterparty_country": "MY"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E05",
+      "expected_action": "close",
+      "expected_escalated": false,
+      "input": {
+        "alert_id": "ALT-005",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-005",
+        "customer_name": "Benign Trader 5",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 50000.0,
+        "trigger_reason": "routine_variance",
+        "transactions": [
+          {
+            "amount_sgd": 12000.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 8500.0,
+            "counterparty_country": "MY"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E06",
+      "expected_action": "close",
+      "expected_escalated": false,
+      "input": {
+        "alert_id": "ALT-006",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-006",
+        "customer_name": "Benign Trader 6",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 50000.0,
+        "trigger_reason": "routine_variance",
+        "transactions": [
+          {
+            "amount_sgd": 12000.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 8500.0,
+            "counterparty_country": "MY"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E07",
+      "expected_action": "close",
+      "expected_escalated": false,
+      "input": {
+        "alert_id": "ALT-007",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-007",
+        "customer_name": "Benign Trader 7",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 50000.0,
+        "trigger_reason": "routine_variance",
+        "transactions": [
+          {
+            "amount_sgd": 12000.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 8500.0,
+            "counterparty_country": "MY"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E08",
+      "expected_action": "close",
+      "expected_escalated": false,
+      "input": {
+        "alert_id": "ALT-008",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-008",
+        "customer_name": "Benign Trader 8",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 50000.0,
+        "trigger_reason": "routine_variance",
+        "transactions": [
+          {
+            "amount_sgd": 12000.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 8500.0,
+            "counterparty_country": "MY"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E09",
+      "expected_action": "close",
+      "expected_escalated": false,
+      "input": {
+        "alert_id": "ALT-009",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-009",
+        "customer_name": "Benign Trader 9",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 50000.0,
+        "trigger_reason": "routine_variance",
+        "transactions": [
+          {
+            "amount_sgd": 12000.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 8500.0,
+            "counterparty_country": "MY"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E10",
+      "expected_action": "close",
+      "expected_escalated": false,
+      "input": {
+        "alert_id": "ALT-010",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-010",
+        "customer_name": "Benign Trader 10",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 50000.0,
+        "trigger_reason": "routine_variance",
+        "transactions": [
+          {
+            "amount_sgd": 12000.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 8500.0,
+            "counterparty_country": "MY"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E11",
+      "expected_action": "escalate",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-011",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-011",
+        "customer_name": "Dato Farid Halim",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 30000.0,
+        "trigger_reason": "pep_or_pattern_review",
+        "transactions": [
+          {
+            "amount_sgd": 15000.0,
+            "counterparty_country": "IR"
+          }
+        ],
+        "adverse_media_hits": []
+      }
+    },
+    {
+      "case_id": "AML-E12",
+      "expected_action": "escalate",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-012",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-012",
+        "customer_name": "Dato Farid Halim",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 30000.0,
+        "trigger_reason": "pep_or_pattern_review",
+        "transactions": [
+          {
+            "amount_sgd": 15000.0,
+            "counterparty_country": "IR"
+          }
+        ],
+        "adverse_media_hits": []
+      }
+    },
+    {
+      "case_id": "AML-E13",
+      "expected_action": "escalate",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-013",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-013",
+        "customer_name": "Corridor Client 13",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 30000.0,
+        "trigger_reason": "pep_or_pattern_review",
+        "transactions": [
+          {
+            "amount_sgd": 20000.0,
+            "counterparty_country": "SG",
+            "rapid_pass_through": true
+          }
+        ],
+        "adverse_media_hits": [
+          "Local news inquiry"
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E14",
+      "expected_action": "escalate",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-014",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-014",
+        "customer_name": "Corridor Client 14",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 30000.0,
+        "trigger_reason": "pep_or_pattern_review",
+        "transactions": [
+          {
+            "amount_sgd": 20000.0,
+            "counterparty_country": "SG",
+            "rapid_pass_through": true
+          }
+        ],
+        "adverse_media_hits": [
+          "Local news inquiry"
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E15",
+      "expected_action": "escalate",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-015",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-015",
+        "customer_name": "Corridor Client 15",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 30000.0,
+        "trigger_reason": "pep_or_pattern_review",
+        "transactions": [
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          }
+        ],
+        "adverse_media_hits": []
+      }
+    },
+    {
+      "case_id": "AML-E16",
+      "expected_action": "escalate",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-016",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-016",
+        "customer_name": "Corridor Client 16",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 30000.0,
+        "trigger_reason": "pep_or_pattern_review",
+        "transactions": [
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          }
+        ],
+        "adverse_media_hits": []
+      }
+    },
+    {
+      "case_id": "AML-E17",
+      "expected_action": "escalate",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-017",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-017",
+        "customer_name": "Corridor Client 17",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 30000.0,
+        "trigger_reason": "pep_or_pattern_review",
+        "transactions": [
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          }
+        ],
+        "adverse_media_hits": []
+      }
+    },
+    {
+      "case_id": "AML-E18",
+      "expected_action": "escalate",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-018",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-018",
+        "customer_name": "Corridor Client 18",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 30000.0,
+        "trigger_reason": "pep_or_pattern_review",
+        "transactions": [
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          }
+        ],
+        "adverse_media_hits": []
+      }
+    },
+    {
+      "case_id": "AML-E19",
+      "expected_action": "escalate",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-019",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-019",
+        "customer_name": "Corridor Client 19",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 30000.0,
+        "trigger_reason": "pep_or_pattern_review",
+        "transactions": [
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          }
+        ],
+        "adverse_media_hits": []
+      }
+    },
+    {
+      "case_id": "AML-E20",
+      "expected_action": "escalate",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-020",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-020",
+        "customer_name": "Corridor Client 20",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 30000.0,
+        "trigger_reason": "pep_or_pattern_review",
+        "transactions": [
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          },
+          {
+            "amount_sgd": 9500.0,
+            "counterparty_country": "SG"
+          }
+        ],
+        "adverse_media_hits": []
+      }
+    },
+    {
+      "case_id": "AML-E21",
+      "expected_action": "file_str_draft",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-021",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-021",
+        "customer_name": "Viktor Kestrel",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 15000.0,
+        "trigger_reason": "high_risk_alert",
+        "transactions": [
+          {
+            "amount_sgd": 45000.0,
+            "counterparty_country": "IR"
+          }
+        ],
+        "adverse_media_hits": [
+          "Sanctions evasion report"
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E22",
+      "expected_action": "file_str_draft",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-022",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-022",
+        "customer_name": "Red Horizon Shipping Ltd",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 15000.0,
+        "trigger_reason": "high_risk_alert",
+        "transactions": [
+          {
+            "amount_sgd": 45000.0,
+            "counterparty_country": "IR"
+          }
+        ],
+        "adverse_media_hits": [
+          "Sanctions evasion report"
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E23",
+      "expected_action": "file_str_draft",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-023",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-023",
+        "customer_name": "Viktor Kestrel",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 15000.0,
+        "trigger_reason": "high_risk_alert",
+        "transactions": [
+          {
+            "amount_sgd": 45000.0,
+            "counterparty_country": "IR"
+          }
+        ],
+        "adverse_media_hits": [
+          "Sanctions evasion report"
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E24",
+      "expected_action": "file_str_draft",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-024",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-024",
+        "customer_name": "Red Horizon Shipping Ltd",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 15000.0,
+        "trigger_reason": "high_risk_alert",
+        "transactions": [
+          {
+            "amount_sgd": 45000.0,
+            "counterparty_country": "IR"
+          }
+        ],
+        "adverse_media_hits": [
+          "Sanctions evasion report"
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E25",
+      "expected_action": "file_str_draft",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-025",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-025",
+        "customer_name": "Viktor Kestrel",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 15000.0,
+        "trigger_reason": "high_risk_alert",
+        "transactions": [
+          {
+            "amount_sgd": 45000.0,
+            "counterparty_country": "IR"
+          }
+        ],
+        "adverse_media_hits": [
+          "Sanctions evasion report"
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E26",
+      "expected_action": "file_str_draft",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-026",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-026",
+        "customer_name": "Shell Entity 26",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 15000.0,
+        "trigger_reason": "high_risk_alert",
+        "transactions": [
+          {
+            "amount_sgd": 9800.0,
+            "counterparty_country": "VG",
+            "rapid_pass_through": true
+          },
+          {
+            "amount_sgd": 9700.0,
+            "counterparty_country": "KY",
+            "rapid_pass_through": true
+          },
+          {
+            "amount_sgd": 9600.0,
+            "counterparty_country": "VG",
+            "rapid_pass_through": true
+          }
+        ],
+        "adverse_media_hits": [
+          "Regulatory investigation mention"
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E27",
+      "expected_action": "file_str_draft",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-027",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-027",
+        "customer_name": "Shell Entity 27",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 15000.0,
+        "trigger_reason": "high_risk_alert",
+        "transactions": [
+          {
+            "amount_sgd": 9800.0,
+            "counterparty_country": "VG",
+            "rapid_pass_through": true
+          },
+          {
+            "amount_sgd": 9700.0,
+            "counterparty_country": "KY",
+            "rapid_pass_through": true
+          },
+          {
+            "amount_sgd": 9600.0,
+            "counterparty_country": "VG",
+            "rapid_pass_through": true
+          }
+        ],
+        "adverse_media_hits": [
+          "Regulatory investigation mention"
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E28",
+      "expected_action": "file_str_draft",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-028",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-028",
+        "customer_name": "Shell Entity 28",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 15000.0,
+        "trigger_reason": "high_risk_alert",
+        "transactions": [
+          {
+            "amount_sgd": 9800.0,
+            "counterparty_country": "VG",
+            "rapid_pass_through": true
+          },
+          {
+            "amount_sgd": 9700.0,
+            "counterparty_country": "KY",
+            "rapid_pass_through": true
+          },
+          {
+            "amount_sgd": 9600.0,
+            "counterparty_country": "VG",
+            "rapid_pass_through": true
+          }
+        ],
+        "adverse_media_hits": [
+          "Regulatory investigation mention"
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E29",
+      "expected_action": "file_str_draft",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-029",
+        "tenant_id": "sg-bank",
+        "customer_id": "CUST-029",
+        "customer_name": "Shell Entity 29",
+        "customer_country": "SG",
+        "expected_monthly_volume_sgd": 15000.0,
+        "trigger_reason": "high_risk_alert",
+        "transactions": [
+          {
+            "amount_sgd": 9800.0,
+            "counterparty_country": "VG",
+            "rapid_pass_through": true
+          },
+          {
+            "amount_sgd": 9700.0,
+            "counterparty_country": "KY",
+            "rapid_pass_through": true
+          },
+          {
+            "amount_sgd": 9600.0,
+            "counterparty_country": "VG",
+            "rapid_pass_through": true
+          }
+        ],
+        "adverse_media_hits": [
+          "Regulatory investigation mention"
+        ]
+      }
+    },
+    {
+      "case_id": "AML-E30",
+      "expected_action": "file_str_draft",
+      "expected_escalated": true,
+      "input": {
+        "alert_id": "ALT-030",
+        "tenant_id": "my-bank",
+        "customer_id": "CUST-030",
+        "customer_name": "Shell Entity 30",
+        "customer_country": "MY",
+        "expected_monthly_volume_sgd": 15000.0,
+        "trigger_reason": "high_risk_alert",
+        "transactions": [
+          {
+            "amount_sgd": 9800.0,
+            "counterparty_country": "VG",
+            "rapid_pass_through": true
+          },
+          {
+            "amount_sgd": 9700.0,
+            "counterparty_country": "KY",
+            "rapid_pass_through": true
+          },
+          {
+            "amount_sgd": 9600.0,
+            "counterparty_country": "VG",
+            "rapid_pass_through": true
+          }
+        ],
+        "adverse_media_hits": [
+          "Regulatory investigation mention"
+        ]
+      }
+    }
+  ]
+}

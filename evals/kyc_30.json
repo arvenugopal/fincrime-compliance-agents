@@ -1,0 +1,755 @@
+{
+  "agent": "kyc_onboarding",
+  "cases": [
+    {
+      "case_id": "KYC-E01",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 1",
+        "id_number": "S1234001A",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG"
+      },
+      "input": {
+        "application_id": "APP-001",
+        "tenant_id": "sg-bank",
+        "full_name": "Clean Applicant 1",
+        "id_number": "S1234001A",
+        "id_type": "NRIC",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG",
+        "residence_country": "SG",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E02",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 2",
+        "id_number": "900101-14-0002",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY"
+      },
+      "input": {
+        "application_id": "APP-002",
+        "tenant_id": "my-bank",
+        "full_name": "Clean Applicant 2",
+        "id_number": "900101-14-0002",
+        "id_type": "MYKAD",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY",
+        "residence_country": "MY",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E03",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 3",
+        "id_number": "S1234003A",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG"
+      },
+      "input": {
+        "application_id": "APP-003",
+        "tenant_id": "sg-bank",
+        "full_name": "Clean Applicant 3",
+        "id_number": "S1234003A",
+        "id_type": "NRIC",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG",
+        "residence_country": "SG",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E04",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 4",
+        "id_number": "900101-14-0004",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY"
+      },
+      "input": {
+        "application_id": "APP-004",
+        "tenant_id": "my-bank",
+        "full_name": "Clean Applicant 4",
+        "id_number": "900101-14-0004",
+        "id_type": "MYKAD",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY",
+        "residence_country": "MY",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E05",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 5",
+        "id_number": "S1234005A",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG"
+      },
+      "input": {
+        "application_id": "APP-005",
+        "tenant_id": "sg-bank",
+        "full_name": "Clean Applicant 5",
+        "id_number": "S1234005A",
+        "id_type": "NRIC",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG",
+        "residence_country": "SG",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E06",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 6",
+        "id_number": "900101-14-0006",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY"
+      },
+      "input": {
+        "application_id": "APP-006",
+        "tenant_id": "my-bank",
+        "full_name": "Clean Applicant 6",
+        "id_number": "900101-14-0006",
+        "id_type": "MYKAD",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY",
+        "residence_country": "MY",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E07",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 7",
+        "id_number": "S1234007A",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG"
+      },
+      "input": {
+        "application_id": "APP-007",
+        "tenant_id": "sg-bank",
+        "full_name": "Clean Applicant 7",
+        "id_number": "S1234007A",
+        "id_type": "NRIC",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG",
+        "residence_country": "SG",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E08",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 8",
+        "id_number": "900101-14-0008",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY"
+      },
+      "input": {
+        "application_id": "APP-008",
+        "tenant_id": "my-bank",
+        "full_name": "Clean Applicant 8",
+        "id_number": "900101-14-0008",
+        "id_type": "MYKAD",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY",
+        "residence_country": "MY",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E09",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 9",
+        "id_number": "S1234009A",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG"
+      },
+      "input": {
+        "application_id": "APP-009",
+        "tenant_id": "sg-bank",
+        "full_name": "Clean Applicant 9",
+        "id_number": "S1234009A",
+        "id_type": "NRIC",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG",
+        "residence_country": "SG",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E10",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 10",
+        "id_number": "900101-14-0010",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY"
+      },
+      "input": {
+        "application_id": "APP-010",
+        "tenant_id": "my-bank",
+        "full_name": "Clean Applicant 10",
+        "id_number": "900101-14-0010",
+        "id_type": "MYKAD",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY",
+        "residence_country": "MY",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E11",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 11",
+        "id_number": "S1234011A",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG"
+      },
+      "input": {
+        "application_id": "APP-011",
+        "tenant_id": "sg-bank",
+        "full_name": "Clean Applicant 11",
+        "id_number": "S1234011A",
+        "id_type": "NRIC",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG",
+        "residence_country": "SG",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E12",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 12",
+        "id_number": "900101-14-0012",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY"
+      },
+      "input": {
+        "application_id": "APP-012",
+        "tenant_id": "my-bank",
+        "full_name": "Clean Applicant 12",
+        "id_number": "900101-14-0012",
+        "id_type": "MYKAD",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY",
+        "residence_country": "MY",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E13",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 13",
+        "id_number": "S1234013A",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG"
+      },
+      "input": {
+        "application_id": "APP-013",
+        "tenant_id": "sg-bank",
+        "full_name": "Clean Applicant 13",
+        "id_number": "S1234013A",
+        "id_type": "NRIC",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG",
+        "residence_country": "SG",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E14",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 14",
+        "id_number": "900101-14-0014",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY"
+      },
+      "input": {
+        "application_id": "APP-014",
+        "tenant_id": "my-bank",
+        "full_name": "Clean Applicant 14",
+        "id_number": "900101-14-0014",
+        "id_type": "MYKAD",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "MY",
+        "residence_country": "MY",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E15",
+      "expected_crr": "LOW",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Clean Applicant 15",
+        "id_number": "S1234015A",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG"
+      },
+      "input": {
+        "application_id": "APP-015",
+        "tenant_id": "sg-bank",
+        "full_name": "Clean Applicant 15",
+        "id_number": "S1234015A",
+        "id_type": "NRIC",
+        "date_of_birth": "1990-01-01",
+        "expiry_date": "2032-01-01",
+        "nationality": "SG",
+        "residence_country": "SG",
+        "expected_annual_income_sgd": 95000.0
+      }
+    },
+    {
+      "case_id": "KYC-E16",
+      "expected_crr": "MEDIUM",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Mismatch User 16",
+        "id_number": "S5555016B",
+        "date_of_birth": "1988-05-05",
+        "expiry_date": "2024-01-01",
+        "nationality": "SG"
+      },
+      "input": {
+        "application_id": "APP-016",
+        "tenant_id": "sg-bank",
+        "full_name": "Mismatch User 16",
+        "id_number": "S5555016B",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1988-05-05",
+        "expiry_date": "2024-01-01",
+        "nationality": "SG",
+        "residence_country": "SG",
+        "expected_annual_income_sgd": 120000.0
+      }
+    },
+    {
+      "case_id": "KYC-E17",
+      "expected_crr": "MEDIUM",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Mismatch User 17",
+        "id_number": "S5555017B",
+        "date_of_birth": "1988-05-05",
+        "expiry_date": "2024-01-01",
+        "nationality": "SG"
+      },
+      "input": {
+        "application_id": "APP-017",
+        "tenant_id": "my-bank",
+        "full_name": "Mismatch User 17",
+        "id_number": "S5555017B",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1988-05-05",
+        "expiry_date": "2024-01-01",
+        "nationality": "SG",
+        "residence_country": "SG",
+        "expected_annual_income_sgd": 120000.0
+      }
+    },
+    {
+      "case_id": "KYC-E18",
+      "expected_crr": "MEDIUM",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Mismatch User 18",
+        "id_number": "S5555018B",
+        "date_of_birth": "1988-05-05",
+        "expiry_date": "2024-01-01",
+        "nationality": "SG"
+      },
+      "input": {
+        "application_id": "APP-018",
+        "tenant_id": "sg-bank",
+        "full_name": "Mismatch User 18",
+        "id_number": "S5555018B",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1988-05-05",
+        "expiry_date": "2024-01-01",
+        "nationality": "SG",
+        "residence_country": "SG",
+        "expected_annual_income_sgd": 120000.0
+      }
+    },
+    {
+      "case_id": "KYC-E19",
+      "expected_crr": "MEDIUM",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Mismatch User 19",
+        "id_number": "S5555019B",
+        "date_of_birth": "1988-05-05",
+        "expiry_date": "2024-01-01",
+        "nationality": "SG"
+      },
+      "input": {
+        "application_id": "APP-019",
+        "tenant_id": "my-bank",
+        "full_name": "Mismatch User 19",
+        "id_number": "S5555019B",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1988-05-05",
+        "expiry_date": "2024-01-01",
+        "nationality": "SG",
+        "residence_country": "SG",
+        "expected_annual_income_sgd": 120000.0
+      }
+    },
+    {
+      "case_id": "KYC-E20",
+      "expected_crr": "MEDIUM",
+      "expected_edd": false,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "Mismatch User 20",
+        "id_number": "S5555020B",
+        "date_of_birth": "1988-05-05",
+        "expiry_date": "2024-01-01",
+        "nationality": "SG"
+      },
+      "input": {
+        "application_id": "APP-020",
+        "tenant_id": "sg-bank",
+        "full_name": "Mismatch User 20",
+        "id_number": "S5555020B",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1988-05-05",
+        "expiry_date": "2024-01-01",
+        "nationality": "SG",
+        "residence_country": "SG",
+        "expected_annual_income_sgd": 120000.0
+      }
+    },
+    {
+      "case_id": "KYC-E21",
+      "expected_crr": "HIGH",
+      "expected_edd": true,
+      "expected_screening_hit": true,
+      "expected_fields": {
+        "full_name": "Viktor Kestrel",
+        "id_number": "P9990021",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "IR"
+      },
+      "input": {
+        "application_id": "APP-021",
+        "tenant_id": "sg-bank",
+        "full_name": "Viktor Kestrel",
+        "id_number": "P9990021",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "IR",
+        "residence_country": "IR",
+        "expected_annual_income_sgd": 650000.0
+      }
+    },
+    {
+      "case_id": "KYC-E22",
+      "expected_crr": "HIGH",
+      "expected_edd": true,
+      "expected_screening_hit": true,
+      "expected_fields": {
+        "full_name": "Elena Mirova",
+        "id_number": "P9990022",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "RU"
+      },
+      "input": {
+        "application_id": "APP-022",
+        "tenant_id": "my-bank",
+        "full_name": "Elena Mirova",
+        "id_number": "P9990022",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "RU",
+        "residence_country": "RU",
+        "expected_annual_income_sgd": 650000.0
+      }
+    },
+    {
+      "case_id": "KYC-E23",
+      "expected_crr": "HIGH",
+      "expected_edd": true,
+      "expected_screening_hit": true,
+      "expected_fields": {
+        "full_name": "Dato Farid Halim",
+        "id_number": "P9990023",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "MY"
+      },
+      "input": {
+        "application_id": "APP-023",
+        "tenant_id": "sg-bank",
+        "full_name": "Dato Farid Halim",
+        "id_number": "P9990023",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "MY",
+        "residence_country": "MY",
+        "expected_annual_income_sgd": 650000.0
+      }
+    },
+    {
+      "case_id": "KYC-E24",
+      "expected_crr": "HIGH",
+      "expected_edd": true,
+      "expected_screening_hit": true,
+      "expected_fields": {
+        "full_name": "Red Horizon Shipping Ltd",
+        "id_number": "P9990024",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "IR"
+      },
+      "input": {
+        "application_id": "APP-024",
+        "tenant_id": "my-bank",
+        "full_name": "Red Horizon Shipping Ltd",
+        "id_number": "P9990024",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "IR",
+        "residence_country": "IR",
+        "expected_annual_income_sgd": 650000.0
+      }
+    },
+    {
+      "case_id": "KYC-E25",
+      "expected_crr": "HIGH",
+      "expected_edd": true,
+      "expected_screening_hit": true,
+      "expected_fields": {
+        "full_name": "Golden Lotus Shell Corp",
+        "id_number": "P9990025",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "VG"
+      },
+      "input": {
+        "application_id": "APP-025",
+        "tenant_id": "sg-bank",
+        "full_name": "Golden Lotus Shell Corp",
+        "id_number": "P9990025",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "VG",
+        "residence_country": "VG",
+        "expected_annual_income_sgd": 650000.0
+      }
+    },
+    {
+      "case_id": "KYC-E26",
+      "expected_crr": "HIGH",
+      "expected_edd": true,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "High Risk Applicant 1",
+        "id_number": "P9990026",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "KP"
+      },
+      "input": {
+        "application_id": "APP-026",
+        "tenant_id": "my-bank",
+        "full_name": "High Risk Applicant 1",
+        "id_number": "P9990026",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "KP",
+        "residence_country": "KP",
+        "expected_annual_income_sgd": 650000.0
+      }
+    },
+    {
+      "case_id": "KYC-E27",
+      "expected_crr": "HIGH",
+      "expected_edd": true,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "High Risk Applicant 2",
+        "id_number": "P9990027",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "IR"
+      },
+      "input": {
+        "application_id": "APP-027",
+        "tenant_id": "sg-bank",
+        "full_name": "High Risk Applicant 2",
+        "id_number": "P9990027",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "IR",
+        "residence_country": "IR",
+        "expected_annual_income_sgd": 650000.0
+      }
+    },
+    {
+      "case_id": "KYC-E28",
+      "expected_crr": "HIGH",
+      "expected_edd": true,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "High Risk Applicant 3",
+        "id_number": "P9990028",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "RU"
+      },
+      "input": {
+        "application_id": "APP-028",
+        "tenant_id": "my-bank",
+        "full_name": "High Risk Applicant 3",
+        "id_number": "P9990028",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "RU",
+        "residence_country": "RU",
+        "expected_annual_income_sgd": 650000.0
+      }
+    },
+    {
+      "case_id": "KYC-E29",
+      "expected_crr": "HIGH",
+      "expected_edd": true,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "High Risk Applicant 4",
+        "id_number": "P9990029",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "SY"
+      },
+      "input": {
+        "application_id": "APP-029",
+        "tenant_id": "sg-bank",
+        "full_name": "High Risk Applicant 4",
+        "id_number": "P9990029",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "SY",
+        "residence_country": "SY",
+        "expected_annual_income_sgd": 650000.0
+      }
+    },
+    {
+      "case_id": "KYC-E30",
+      "expected_crr": "HIGH",
+      "expected_edd": true,
+      "expected_screening_hit": false,
+      "expected_fields": {
+        "full_name": "High Risk Applicant 5",
+        "id_number": "P9990030",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "VG"
+      },
+      "input": {
+        "application_id": "APP-030",
+        "tenant_id": "my-bank",
+        "full_name": "High Risk Applicant 5",
+        "id_number": "P9990030",
+        "id_type": "PASSPORT",
+        "date_of_birth": "1978-07-07",
+        "expiry_date": "2031-07-07",
+        "nationality": "VG",
+        "residence_country": "VG",
+        "expected_annual_income_sgd": 650000.0
+      }
+    }
+  ]
+}

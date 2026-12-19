@@ -1,0 +1,55 @@
+version: "1.0.0"
+
+agents:
+  aml_triage:
+    service_account: "svc-aml-triage"
+    allowed_tenants: ["sg-bank", "my-bank"]
+    allowed_tools:
+      - "get_customer_profile"
+      - "get_transaction_history"
+      - "screen_opensanctions"
+      - "search_adverse_media"
+      - "rag.query"
+    approval_required_actions:
+      - "file_str_draft"
+      - "close_account"
+
+  kyc_onboarding:
+    service_account: "svc-kyc-onboarding"
+    allowed_tenants: ["sg-bank", "my-bank"]
+    allowed_tools:
+      - "extract_id_fields"
+      - "validate_application"
+      - "screen_opensanctions"
+      - "rag.query"
+    approval_required_actions:
+      - "approve_edd"
+      - "reject_onboarding"
+
+  soc2_review:
+    service_account: "svc-soc2-review"
+    allowed_tenants: ["sg-bank", "my-bank"]
+    allowed_tools:
+      - "parse_soc2_pdf"
+      - "map_oscal_controls"
+      - "rag.query"
+    approval_required_actions:
+      - "accept_vendor_exception"
+
+analysts:
+  priya-sg:
+    display_name: "Priya Nair (SG FCC Senior Analyst)"
+    tenants: ["sg-bank"]
+    roles: ["analyst", "approver"]
+  hafiz-my:
+    display_name: "Hafiz Rahman (MY FCC Compliance Officer)"
+    tenants: ["my-bank"]
+    roles: ["analyst", "approver"]
+  wei-tprm:
+    display_name: "Wei Lin (Regional TPRM Reviewer)"
+    tenants: ["sg-bank", "my-bank"]
+    roles: ["analyst", "approver"]
+  jun-auditor:
+    display_name: "Jun Tan (Internal Audit — Read Only)"
+    tenants: ["sg-bank", "my-bank"]
+    roles: ["auditor"]
