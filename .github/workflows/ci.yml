@@ -1,0 +1,108 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  python-quality-tests-and-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev,ui]"
+
+      - name: Ruff lint
+        run: ruff check src tests
+
+      - name: Mypy type check
+        run: mypy src/fincrime
+
+      - name: Bandit SAST
+        run: bandit -r src -ll
+
+      - name: Dependency audit (pip-audit)
+        run: pip-audit --skip-editable
+
+      - name: Unit and integration tests
+        env:
+          FINCRIME_MODE: local
+        run: pytest tests --cov=src/fincrime --cov-report=term-missing
+
+      - name: 90-case compliance evaluation CI gate (30 AML, 30 KYC, 30 SOC 2)
+        env:
+          FINCRIME_MODE: local
+        run: fincrime eval
+
+  docker-build-check:
+    runs-on: ubuntu-latest
+    needs: python-quality-tests-and-eval
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build API image (no push)
+        run: docker build -f Dockerfile.api -t fincrime-api:ci .
+
+      - name: Build UI image (no push)
+        run: docker build -f Dockerfile.ui -t fincrime-ui:ci .
+
+  terraform-validate-tflint-checkov:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        env: [dev, prod]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9.8"
+
+      - name: Setup TFLint
+        uses: terraform-linters/setup-tflint@v4
+        with:
+          tflint_version: v0.54.0
+
+      - name: Terraform format check
+        working-directory: terraform
+        run: terraform fmt -check -recursive
+
+      - name: Terraform init (no backend)
+        working-directory: terraform/environments/${{ matrix.env }}
+        run: terraform init -backend=false
+
+      - name: Terraform validate
+        working-directory: terraform/environments/${{ matrix.env }}
+        run: terraform validate
+
+      - name: TFLint check
+        working-directory: terraform/environments/${{ matrix.env }}
+        run: |
+          tflint --init --config "${{ github.workspace }}/terraform/.tflint.hcl"
+          tflint --config "${{ github.workspace }}/terraform/.tflint.hcl"
+
+      - name: Checkov scan
+        uses: bridgecrewio/checkov-action@v12
+        with:
+          directory: terraform/environments/${{ matrix.env }}
+          framework: terraform
+          soft_fail: false
+          download_external_modules: false
