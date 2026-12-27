@@ -169,11 +169,3 @@ Detailed in `README.md` covering Amazon Bedrock + Guardrails token usage (~12k t
 5. **Step 5 — Backend, Analyst UI, Docker Compose & 90-case Eval Gate:** `case_store.py`, `eval/runner.py`, FastAPI `api/app.py`, Streamlit `ui/app.py`, `cli.py`, `Dockerfile.api`, `Dockerfile.ui`, `docker-compose.yml` → run integration tests (`test_api_workflow.py`, `test_eval_gates_90.py`), `ruff`, `mypy`, `bandit`.
 6. **Step 6 — AWS Terraform (`dev` & `prod`), GCP Mapping, CI & README:** `terraform/modules/fincrime_stack/`, `environments/{dev,prod}/`, `.tflint.hcl`, `.github/workflows/ci.yml` (with `pytest`, `ruff`, `mypy`, `bandit`, `pip-audit`, eval gate, Docker build, `terraform validate`, `tflint`, `checkov`), `docs/gcp-mapping.md`, `README.md` (with Description, Objective, Mermaid diagram, regulatory mapping table, threat model, cost/1k alerts, 3-min demo script).
 7. **Step 7 — Final verification & clean commits** as `Venugopal A.R. <venugopal.ar@gmail.com>`.
-
----
-
-## 5. Please Confirm Before I Start
-
-1. **Approve this `PLAN.md`** (or request adjustments to any agent, policy, or Terraform choice).
-2. **UI & PDF libraries:** Should I install `streamlit`, `pillow`, `reportlab`, `pypdf`, and `mypy` inside the project `.venv` (alongside `fastapi`, `langgraph`, `ruff`, `pytest`, `bandit`, `pip-audit`)?
-3. **Publishing preference:** After building and verifying locally, should I publish `fincrime-compliance-agents` to GitHub under `arvenugopal` (public or private) and verify all CI checks (`terraform validate`, `tflint`, `checkov`, `mypy`, `ruff`, eval gate)?
